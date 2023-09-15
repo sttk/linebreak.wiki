@@ -8,6 +8,7 @@ For text wrapping, the following points should be considered:
 
 > Refs.
 > - [Unicode® Standard Annex #11 / EAST ASIAN WIDTH](https://unicode.org/reports/tr11/)
+> - Golang Support: [golang.org/x/text](https://pkg.go.dev/golang.org/x/text@v0.13.0/width)
 
 <a name="break"></a>
 ## Position of line break (Word break/Word delimitation)
