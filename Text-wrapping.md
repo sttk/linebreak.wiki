@@ -15,7 +15,7 @@ For text wrapping, the following points should be considered:
 
 > Refs.
 > - [Unicode Line Breaking Algorithm](https://www.unicode.org/reports/tr14/)
-> - [The Unicode® Standard Version 15.0 / 5.8 Newline Guidelines](https://www.unicode.org/versions/Unicode15.0.0/ch05.pdf)
+> - ~~[The Unicode® Standard Version 15.0 / 5.8 Newline Guidelines](https://www.unicode.org/versions/Unicode15.0.0/ch05.pdf)~~
 > - [Line breaking at orthographic syllable boundaries](https://www.unicode.org/review/pri472/)
 > - [mdn web docs / Wrapping and breaking text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text)
 
